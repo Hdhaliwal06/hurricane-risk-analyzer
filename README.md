@@ -1,6 +1,6 @@
 # Historical Hurricane Risk Analyzer
 
-A Python toolkit that builds a historical hurricane risk profile for a coastal
+In this project, I built Python toolkit that builds a historical hurricane risk profile for a coastal
 location. It can run from a small sample CSV, refresh a larger North Atlantic
 dataset from NOAA IBTrACS, score local risk, and export a standalone HTML report
 with charts.
